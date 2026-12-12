@@ -1,0 +1,15 @@
+{
+  "name": "kischat-ios",
+  "private": true,
+  "version": "1.0.0",
+  "description": "KisChat iOS app wrapper built with Tauri 2",
+  "scripts": {
+    "tauri": "tauri",
+    "ios:init": "tauri ios init",
+    "ios:ipa": "tauri ios build --export-method debugging",
+    "ios:appstore": "tauri ios build --export-method app-store-connect"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.0"
+  }
+}
